@@ -41,7 +41,7 @@
   "deprecated": false,
   "description": "ioBroker HP ILO",
   "devDependencies": {
-    "@iobroker/testing": "^1.1.10",
+    "@iobroker/testing": "^6.3.4",
     "chai": "^4.2.0",
     "grunt": "^1.0.1",
     "grunt-contrib-jshint": "^1.1.0",
